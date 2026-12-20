@@ -79,7 +79,7 @@ choice makes one of them impossible or absurd, it is the wrong choice.
 
 ## Mission 01 · The Contract
 
-**Date completed:** [Date]
+**Date completed:** 20261218
 
 ### Read First
 
@@ -146,7 +146,7 @@ this." It says nothing about how the machine is built.
 
 ## Mission 02 · Choose Your Operand Style
 
-**Date completed:** [Date]
+**Date completed:** 20261218
 
 ### Read First
 
@@ -232,7 +232,7 @@ two-address, use three-address; if you chose accumulator, use stack).
 
 ## Mission 03 · The Encoding Budget
 
-**Date completed:** [Date]
+**Date completed:** 20261218
 
 ### Read First
 
@@ -330,7 +330,7 @@ variable-length ones?
 
 ## Mission 04 · Registers
 
-**Date completed:** [Date]
+**Date completed:** 20261218
 
 ### Read First
 
@@ -401,7 +401,7 @@ instructions?
 
 ## Mission 05 · Addressing Modes
 
-**Date completed:** [Date]
+**Date completed:** 20261218
 
 ### Read First
 
@@ -484,7 +484,7 @@ anywhere in memory?
 
 ## Mission 06 · Control Flow
 
-**Date completed:** [Date]
+**Date completed:** 20261218
 
 ### Read First
 
@@ -566,7 +566,7 @@ become register-compare, or the reverse).
 
 ## Mission 07 · The Assembler
 
-**Date completed:** [Date]
+**Date completed:** 20261218
 
 ### Read First
 
@@ -648,7 +648,7 @@ your opcode table?
 
 ## Mission 08 · Validation
 
-**Date completed:** [Date]
+**Date completed:** 20261218
 **Final checkpoint passed:** [Yes / No]
 
 ### Read First
